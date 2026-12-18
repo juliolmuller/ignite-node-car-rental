@@ -2,7 +2,6 @@
   "name": "rentx",
   "version": "0.1.0",
   "private": true,
-  "license": "MIT",
   "scripts": {
     "prepare": "husky install",
     "commit": "git-cz",
